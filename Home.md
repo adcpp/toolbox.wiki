@@ -7,5 +7,5 @@ BootStrap foi uma ferramenta que nos veio facilitar a vida para o layout da pagi
 
 ### JavaScript 
 
-Javascript é uma linguagem de programação interpretada. ficha12,14
+Javascript é uma linguagem de programação interpretada.E utilizamos nas seguintes fichas: ficha12,14
  
